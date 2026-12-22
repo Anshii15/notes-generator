@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: youtube-notes-backend
+    env: docker
+    rootDir: backend
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false # Set this securely in the Render dashboard
